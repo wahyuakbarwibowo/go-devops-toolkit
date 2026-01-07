@@ -13,3 +13,5 @@ A lightweight DevOps CLI tool written in Go to check system readiness for Docker
 
 ## Use Case
 Perfect for DevOps engineers who want quick system diagnostics before deployment.
+
+![CI](https://github.com/wahyuakbarwibowo/go-devops-toolkit/actions/workflows/ci.yml/badge.svg)
